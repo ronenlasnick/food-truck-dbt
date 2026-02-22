@@ -1,4 +1,12 @@
+# macOS
+.DS_Store
 
+# dbt
 target/
 dbt_packages/
 logs/
+*.log
+
+# venv
+.venv/
+venv/
