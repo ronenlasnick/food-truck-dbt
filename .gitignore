@@ -1,12 +1,15 @@
-# macOS
-.DS_Store
-
 # dbt
 target/
 dbt_packages/
 logs/
-*.log
 
-# venv
+# python
 .venv/
-venv/
+__pycache__/
+*.pyc
+
+# mac
+.DS_Store
+
+# dbt local profiles (never commit)
+profiles.yml
